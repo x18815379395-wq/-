@@ -1,0 +1,65 @@
+pandas>=1.3.0
+numpy>=1.21.0
+openpyxl>=3.0.0
+python-docx>=0.8.0
+reportlab>=3.5.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+requests>=2.25.0
+beautifulsoup4>=4.9.0
+jinja2>=3.0.0
+PyYAML>=5.4.0
+xlrd>=2.0.1
+Flask>=2.0.0
+Werkzeug>=2.0.0
+cryptography>=40.0.0
+PyPDF2>=3.0.0
+python-dotenv>=1.0.0
+PyMuPDF>=1.26.0
+
+sqlalchemy>=2.0.0
+
+# 可选数据库依赖
+# psycopg2-binary>=2.9.0  # 用于PostgreSQL连接
+# pymysql>=1.0.0  # 用于MySQL连接
+
+# PDF解析依赖
+pdfplumber>=0.10.0
+pymupdf>=1.24.0  # 用于轻量级PDF解析和快速文本提取
+opencv-python>=4.8.0  # 用于图像预处理
+numpy>=1.21.0  # 用于数值计算
+docx2txt>=0.8  # 用于Word转HTML
+pdfkit>=1.0.0  # 用于HTML转PDF
+weasyprint>=59.0  # 用于HTML转PDF备选方案
+
+# 可选依赖，用于PDF解析
+# GPU版本
+# paddlepaddle-gpu>=2.6.0
+# CPU版本
+# paddlepaddle>=2.6.0
+# 通用依赖
+# paddleocr>=2.9.0  # 支持 PP-StructureV3
+
+# 安装说明:
+# Windows用户请先安装Python 3.8或更高版本
+# 可从 https://www.python.org/downloads/ 下载Python
+# 安装后运行以下命令安装依赖：
+# pip install -r requirements.txt
+
+# 如需运行测试，请安装:
+# pip install pytest
+openai>=1.0.0
+mlflow>=2.0.0
+scikit-learn>=1.0.0
+shap>=0.40.0  # 用于模型可解释性
+lime>=0.2.0.1  # 用于模型可解释性
+
+# DeepSeek-OCR依赖
+transformers>=4.51.1  # DeepSeek-OCR需要transformers>=4.51.1
+# flash-attn>=2.7.3  # 可选，用于加速，需要GPU支持
+
+# RAG相关依赖
+langchain-core>=0.1.0
+langchain-text-splitters>=0.1.0
+faiss-cpu>=1.8.0
+sentence-transformers>=2.0.0

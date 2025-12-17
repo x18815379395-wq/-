@@ -1,0 +1,10 @@
+{
+  "model": "alibaba",
+  "api_key": "sk-3b9712aa4a4441c2bd5812e8fea78305",
+  "api_base": "https://dashscope.aliyuncs.com/compatible-mode/v1/",
+  "temperature": 0.7,
+  "max_tokens": 16384,
+  "model_variant": "",
+  "top_p": 1,
+  "frequency_penalty": 0
+}

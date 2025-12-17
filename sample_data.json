@@ -1,0 +1,26 @@
+{
+  "financial_data": [
+    {
+      "year": 2023,
+      "total_assets": 1000000000,
+      "total_liabilities": 600000000,
+      "current_assets": 400000000,
+      "current_liabilities": 250000000,
+      "net_assets": 400000000,
+      "net_profit": 80000000,
+      "revenue": 300000000,
+      "ebit": 120000000,
+      "interest_expense": 20000000
+    }
+  ],
+  "business_data": [
+    {
+      "customer_concentration": 0.4,
+      "non_performing_assets_ratio": 0.02,
+      "interest_rate_exposure": 0.2,
+      "industry_concentration": 0.5,
+      "compliance_score": 0.85,
+      "system_stability_score": 0.9
+    }
+  ]
+}
