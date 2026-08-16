@@ -561,3 +561,7 @@ python -m pytest tests/test_config_loader.py
 ## 联系方式
 
 如有问题或建议，请联系项目团队。
+
+## 作者
+
+stormchaser
