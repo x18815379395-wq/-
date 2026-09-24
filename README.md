@@ -1,3 +1,5 @@
+
+
 # 租赁公司尽调报告自动生成系统
 
 ## 项目概述
@@ -220,6 +222,8 @@ export OPENAI_API_KEY=your_openai_api_key_here
     - `openrouter`：OpenRouter模型配置
       - 类似OpenAI的配置结构
     - `ollama`：本地Ollama模型配置
+      - 类似OpenAI的配置结构
+    - `deepseek`：DeepSeek模型配置
       - 类似OpenAI的配置结构
 
 ### 6. 环境变量注入
